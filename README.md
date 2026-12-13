@@ -1,5 +1,9 @@
-# Amytis — Reducing Cognitive Load in Research Software
+# Amytis — Neurodivergent Research Workspace: HCI Case Study
 **Group K · Final interaction prototype · User research → product design**
+
+## Repository contents and status
+
+This repository currently contains this case study only. It documents a team interaction-design project; application source code and the prototype are not hosted here. The methods used include interviews, survey analysis, personas, interaction prototyping and usability evaluation.
 
 ## My contribution
 I contributed across the full project lifecycle as a member of Group K: user interviews, research analysis, persona development, interaction design, prototyping and evaluation. The design and research findings below are team outcomes.
